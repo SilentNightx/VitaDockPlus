@@ -3,6 +3,11 @@
 [![Discord](https://img.shields.io/discord/686957786327941157?logo=Discord&style=for-the-badge)](https://discord.gg/tQemjGd)[![GitHub release (latest by date)](https://img.shields.io/github/v/release/SilentNightx/VitaDockPlus?style=for-the-badge)](https://github.com/SilentNightx/VitaDockPlus/releases)  
 VitaDock+ is a Linux distribution for Raspberry Pi used to create a PlayStation Vita docking station for video output to a TV.
 
+> [!IMPORTANT]
+> The Pi version hasn't been updated in a while. For now, the recommended way to play is the new Windows version, available on the [Microsoft Store](https://apps.microsoft.com/detail/9PJNGLNP308N).
+
+<a href="https://apps.microsoft.com/detail/9PJNGLNP308N?mode=direct"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" height="48"/></a>
+
 ![Imgur Image](https://i.imgur.com/k2ZPx2m.png)
 
 # Features
